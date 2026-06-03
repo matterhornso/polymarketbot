@@ -1,0 +1,9 @@
+{
+  "id": "2",
+  "subject": "Build React frontend with Polymarket-style UI",
+  "description": "Create a Next.js frontend with wagmi/viem for connecting wallet, viewing markets, and placing bets",
+  "activeForm": "Building frontend",
+  "status": "pending",
+  "blocks": [],
+  "blockedBy": []
+}

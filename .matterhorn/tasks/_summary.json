@@ -1,0 +1,25 @@
+{
+  "sessionId": "f7cf8783-6f67-45a1-a63f-9deddee76c37",
+  "lastUpdated": "2026-05-28T07:43:51.165Z",
+  "taskCount": 3,
+  "tasks": [
+    {
+      "id": "1",
+      "subject": "Scaffold Foundry project with prediction market contract",
+      "status": "in_progress",
+      "description": "Init Foundry, write a simple PredictionMarket.sol contract"
+    },
+    {
+      "id": "2",
+      "subject": "Build React frontend with Polymarket-style UI",
+      "status": "pending",
+      "description": "Create a Next.js frontend with wagmi/viem for connecting wallet, viewing markets, and placing bets"
+    },
+    {
+      "id": "3",
+      "subject": "Add deploy script and wire frontend to contract",
+      "status": "pending",
+      "description": "Foundry deploy script + frontend ABI integration"
+    }
+  ]
+}

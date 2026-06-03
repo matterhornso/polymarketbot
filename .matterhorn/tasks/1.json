@@ -1,0 +1,9 @@
+{
+  "id": "1",
+  "subject": "Scaffold Foundry project with prediction market contract",
+  "description": "Init Foundry, write a simple PredictionMarket.sol contract",
+  "activeForm": "Setting up smart contract",
+  "status": "in_progress",
+  "blocks": [],
+  "blockedBy": []
+}

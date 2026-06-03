@@ -1,0 +1,9 @@
+{
+  "id": "3",
+  "subject": "Add deploy script and wire frontend to contract",
+  "description": "Foundry deploy script + frontend ABI integration",
+  "activeForm": "Wiring deployment",
+  "status": "pending",
+  "blocks": [],
+  "blockedBy": []
+}
